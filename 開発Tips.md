@@ -13,7 +13,6 @@
     └── src/
         ├── app/
         │   ├── _components/
-        │   ├── api/
         │   └── employees/
         │       ├── [id]/
         │       │   ├── edit/
