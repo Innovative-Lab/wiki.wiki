@@ -12,8 +12,8 @@
     │   └── seed.ts
     └── src/
         ├── app/
-        │   ├── _components
-        │   ├── api
+        │   ├── _components/
+        │   ├── api/
         │   └── employees/
         │       ├── [id]/
         │       │   ├── edit/
