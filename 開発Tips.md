@@ -1,8 +1,9 @@
 # 開発Tips
 勤怠管理システム（管理画面）を例に開発Tipsをまとめます。
 
-## 1.構成
+## 1.構成図
 ```
+※省略あり
 └── attend-pro-admin/
     ├── prisma/
     │   ├── migrations/
