@@ -47,7 +47,10 @@
 |       ├─ routers/                     |                                                                                      |
 |       │  └─ employees.ts              | 社員管理ルーター。画面とDBとの中間地点。CRUDの処理が記載されている。                 |
 |       └─ root.ts                      | メインルーター。ルーター追加したらこちらにも記載が必要。 
-## 2.テーブルとSEEDの作り方
+## 2.DBの接続設定
+1. 画像貼り付ける(あとでやる)
+
+## 3.テーブルとSEEDの作り方
 1. `prisma/schema.prisma` に追加したいテーブル定義を設定
     1. 参考：[役職マスタテーブル追加PR](https://github.com/Innovative-Lab/attend-pro-admin/pull/61)
 2. `bun db:push` を実行し、schemaに問題がないか確認
