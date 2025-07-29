@@ -46,4 +46,12 @@
 |    └─ api/                            |                                                                                      |
 |       ├─ routers/                     |                                                                                      |
 |       │  └─ employees.ts              | 社員管理ルーター。画面とDBとの中間地点。CRUDの処理が記載されている。                 |
-|       └─ root.ts                      | メインルーター。ルーター追加したらこちらにも記載が必要。  
+|       └─ root.ts                      | メインルーター。ルーター追加したらこちらにも記載が必要。 
+## 2.テーブルとSEEDの作り方
+1. `prisma/schema.prisma` に追加したいテーブル定義を設定
+    1. 参考：[役職マスタテーブル追加PR](https://github.com/Innovative-Lab/attend-pro-admin/pull/61)
+2. `bun db:push` を実行し、schemaに問題がないか確認
+3. `bun db:generate --name 対応内容` を実行し、マイグレーションファイルを作成
+    1. 前述PRの [migration.sql](https://github.com/Innovative-Lab/attend-pro-admin/pull/61/files#diff-c6842e186d6b31df54ab4c9dc7ea7f2f0c4b1424fa71321a630bfd2725816ef9) に該当します。(コマンド実行にて自動生成)
+4. `bun db:migrate` を実行し、マイグレーションファイルを反映
+5. 自身で用意したDBツールにて追加したテーブルが作成されていることを確認
