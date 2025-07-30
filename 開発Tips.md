@@ -48,7 +48,11 @@
 |       │  └─ employees.ts              | 社員管理ルーター。画面とDBとの中間地点。CRUDの処理が記載されている。                 |
 |       └─ root.ts                      | メインルーター。ルーター追加したらこちらにも記載が必要。 
 ## 2.DBの接続設定
-1. 画像貼り付ける(あとでやる)
+1. [Sequel Ace](https://sequel-ace.com/)を例とした場合の設定値です。
+
+<img width="315" height="294" alt="image" src="https://github.com/user-attachments/assets/26fae57a-c0f8-461a-82ec-f3316b5d7989" />
+
+2. DB設定は[docker-compose.local.yml](https://github.com/Innovative-Lab/attend-pro-environment/blob/main/docker-compose.local.yml)で行っているので、確認しておくと良いと思います。
 
 ## 3.テーブルとSEEDの作り方
 1. `prisma/schema.prisma` に追加したいテーブル定義を設定
